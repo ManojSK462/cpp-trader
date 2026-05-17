@@ -1,0 +1,7 @@
+build/
+*.csv
+*.png
+*.exe
+__pycache__/
+.claude/
+orderbook-design.md
